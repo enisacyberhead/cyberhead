@@ -457,6 +457,30 @@ window.PROGRAMMES = [
   "specialists": true
  },
  {
+  "id": "2571761d492244d38783c4b48d36245f",
+  "institution": "University of Brittany South (Université Bretagne Sud/UBS) - Component National engineering school of Brittany South (ENSIBS)",
+  "name": "Software Cybersecurity and Cybersecurity and data sciences",
+  "type": "Master Degree",
+  "url": "https://www-ensibs.univ-ubs.fr/fr/formations/formations-d-ingenieurs/ingenieuur-cybersecurite-du-logiciel.html",
+  "description": "The software cybersecurity engineer trained at ENSIBS is a computer engineer able to take into account risks related to software vulnerabilities and to provide secure by design. The data science and cybersecurity engineer secures data and its processing but also brings the power of data science to cybersecurity. Possible career paths as Cybersecurity Architect, Cybersecurity Implementer and Penetration Tester, roles defined by the European Cybersecurity Skills Framework (ECSF).",
+  "cost": "Free",
+  "ects": {
+   "total": 180,
+   "security": 61,
+   "law": 5,
+   "org": 23,
+   "internship": 36,
+   "other": 55
+  },
+  "delivery": "Classroom",
+  "language": "French",
+  "city": "Vannes",
+  "country": "France",
+  "established": "2013",
+  "certification": "ANSSI SecNumEdu",
+  "specialists": true
+ },
+ {
   "id": "cc55ffaf17a5af76a5ace62f9aea8e1a",
   "institution": "WSGE University of Applied Sciences",
   "name": "Cybersecurity",
